@@ -117,7 +117,7 @@ cd /root
 | **Contraseña débil** | Fuerza bruta o exposición trivial | Implementar políticas de contraseñas robustas y MFA. |
 
 > [!warning] Principio de Mínimo Privilegio
-> El bit SUID solo debe estar activado en binarios estrictamente necesarios. Herramientas como `find`, `cp` o `mv` con SUID son vectores de escalada triviales documentados en [[GTFOBins]].
+> El bit SUID solo debe estar activado en binarios estrictamente necesarios. Herramientas como `find`, `cp` o `mv` con SUID son vectores de escalada triviales documentados en GTFOBins.
 
 > [!tip] Referencia
-> Consultar [[GTFOBins]] para ver todos los binarios SUID explotables y sus técnicas.
+> Consultar GTFOBins para ver todos los binarios SUID explotables y sus técnicas.

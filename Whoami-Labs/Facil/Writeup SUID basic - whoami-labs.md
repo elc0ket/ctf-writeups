@@ -98,4 +98,4 @@ cat flag.txt
 > Herramientas de lectura/edición como `less`, `vim` o `nano` con SUID permiten modificar archivos del sistema arbitrariamente. Nunca deben tener el bit SUID activado.
 
 > [!tip] Referencia
-> Consultar [[GTFOBins]] → `less` para más técnicas de explotación SUID.
+> Consultar GTFOBins → `less` para más técnicas de explotación SUID.

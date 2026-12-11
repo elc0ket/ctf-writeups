@@ -233,6 +233,6 @@ Writeup: Legacy Intranet Server (whoami-labs)
 FTP/SMB anónimos + Unrestricted File Upload → reverse shell PHP + SUID privesc (find) vía GTFOBins → root 
 
 Writeup completo en GitHub 👇  
-https://github.com/elc0ket/ctf-writeups/tree/main/whoami-labs
+https://github.com/elc0ket/ctf-writeups/tree/main/Whoami-Labs
 
 #HackingEtico #CTF #InfoSec

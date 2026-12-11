@@ -133,5 +133,5 @@ cd /root
 > Intérpretes como `python3`, `vim`, `nano` o `bash` con SUID son vectores de escalada triviales. Nunca deben tener el bit SUID activado.
 
 > [!tip] Referencia
-> Consultar [[GTFOBins]] → `python` para más técnicas de explotación SUID.
+> Consultar GTFOBins → `python` para más técnicas de explotación SUID.
 
