@@ -49,7 +49,7 @@ nmap -p 22,80 -sC -sV -oN allport 192.168.241.191
 http://192.168.241.191/
 ```
 
-![[Pasted image 20260920192508.png]]
+![](<images/Pasted image 20260920192508.png>)
 
 Frase que nos dice en la web principal "NAMARI lo es todo solo debes probar"
 
@@ -67,7 +67,7 @@ gobuster dir -u http://192.168.241.191/ -w /usr/share/wordlists/dirbuster/direct
 http://192.168.241.191/wow/
 ```
 
-![[Pasted image 20260920192902.png]]
+![](<images/Pasted image 20260920192902.png>)
 
 ```
 http://192.168.241.191/wow/clue.txt
@@ -83,7 +83,7 @@ http://192.168.241.191/NAMARI/
 
 Se localiza un formulario de "Subida de Archivos" y otro de "Incluir Archivo" (parámetro `page` vía GET), indicando una posible vulnerabilidad de Local File Inclusion.
 
-![[Pasted image 20260920193012.png]]
+![](<images/Pasted image 20260920193012.png>)
 
 **7. Explotación de LFI**
 
@@ -93,7 +93,7 @@ Archivo a incluir:
 ../../../../../../../../../etc/passwd
 ```
 
-![[Pasted image 20260920193109.png]]
+![](<images/Pasted image 20260920193109.png>)
 
 ![](images/IMG-20260920193142007.png)
 
@@ -173,7 +173,7 @@ stty rows 33 columns 144
 www-data@TheHackersLabs-Templo:/$ whoami
 ```
 
-![[Pasted image 20260920193839.png]]
+![](<images/Pasted image 20260920193839.png>)
 
 **11. Enumeración post-explotación en /opt**
 
@@ -182,14 +182,14 @@ www-data@TheHackersLabs-Templo:/$ cd /opt
 www-data@TheHackersLabs-Templo:/opt$ 
 ```
 
-![[Pasted image 20260920193805.png]]
+![](<images/Pasted image 20260920193805.png>)
 
 ```
 www-data@TheHackersLabs-Templo:/opt$ cd .XXX
 www-data@TheHackersLabs-Templo:/opt/.XXX$ ls
 ```
 
-![[Pasted image 20260920193926.png]]
+![](<images/Pasted image 20260920193926.png>)
 
 **12. Exfiltración y cracking del backup**
 
@@ -254,7 +254,7 @@ rodgar@TheHackersLabs-Templo:~$ sudo -l
 rodgar@TheHackersLabs-Templo:~$ id
 ```
 
-![[Pasted image 20260920194806.png]]
+![](<images/Pasted image 20260920194806.png>)
 
 La pertenencia al grupo `lxd` permite escalar privilegios creando un contenedor privilegiado que monta el sistema de archivos del host.
 
